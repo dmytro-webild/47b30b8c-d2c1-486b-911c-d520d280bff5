@@ -38,8 +38,6 @@ export default function LandingPage() {
         {
           name: "Simülasyonlar",          id: "simulations"},
         {
-          name: "Başvuru",          id: "application"},
-        {
           name: "Başarı Hikayeleri",          id: "testimonials"},
         {
           name: "Blog",          id: "blog"},
@@ -49,6 +47,8 @@ export default function LandingPage() {
           name: "Eğitmenler",          id: "team"},
         {
           name: "Ortaklar",          id: "partners"},
+        {
+          name: "İletişim",          href: "/contact"},
       ]}
       brandName="Simülasyon Türkiye"
     />
@@ -63,7 +63,7 @@ export default function LandingPage() {
       description="Hukuk, İnsan Hakları ve Siyaset Simülasyonlarıyla Gerçek Dünyayı Deneyimle."
       buttons={[
         {
-          text: "Hemen Başvur",          href: "#application"},
+          text: "Hemen Başvur",          href: "/contact"},
         {
           text: "Simülasyonları Keşfet",          href: "#simulations"},
       ]}
@@ -137,7 +137,7 @@ export default function LandingPage() {
             "Gerçekçi mahkeme salonu deneyimi",            "Savcı, avukat ve hakim rolleriyle duruşma",            "Dava analizi ve hukuki süreçleri anlama"],
           buttons: [
             {
-              text: "Detayları Gör",              href: "#application"},
+              text: "Detayları Gör",              href: "/contact"},
           ],
         },
         {
@@ -145,7 +145,7 @@ export default function LandingPage() {
             "Birleşmiş Milletler tarzı komisyon çalışmaları",            "Küresel insan hakları sorunlarına odaklanma",            "Raporlama ve uluslararası diyalog deneyimi"],
           buttons: [
             {
-              text: "Detayları Gör",              href: "#application"},
+              text: "Detayları Gör",              href: "/contact"},
           ],
         },
         {
@@ -153,7 +153,7 @@ export default function LandingPage() {
             "Meclis ve komisyon yapılarında aktif rol",            "Kanun teklifleri hazırlama ve müzakere etme",            "Liderlik ve ikna becerilerini geliştirme"],
           buttons: [
             {
-              text: "Detayları Gör",              href: "#application"},
+              text: "Detayları Gör",              href: "/contact"},
           ],
         },
         {
@@ -276,11 +276,11 @@ export default function LandingPage() {
       text="Türkiye'nin en prestijli genç liderlik simülasyonlarına hemen başvur! Geleceğin karar vericisi sen ol."
       buttons={[
         {
-          text: "Hukuk Simülasyonu İçin Başvur",          href: "#"},
+          text: "Hukuk Simülasyonu İçin Başvur",          href: "/contact"},
         {
-          text: "İnsan Hakları Simülasyonu İçin Başvur",          href: "#"},
+          text: "İnsan Hakları Simülasyonu İçin Başvur",          href: "/contact"},
         {
-          text: "Siyaset Simülasyonu İçin Başvur",          href: "#"},
+          text: "Siyaset Simülasyonu İçin Başvur",          href: "/contact"},
       ]}
     />
   </div>
@@ -334,7 +334,7 @@ export default function LandingPage() {
         {
           title: "İletişim",          items: [
             {
-              label: "Bize Ulaşın",              href: "#application"},
+              label: "Bize Ulaşın",              href: "/contact"},
             {
               label: "Sosyal Medya",              href: "#"},
           ],
