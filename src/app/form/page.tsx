@@ -79,7 +79,7 @@ export default function FormPage() {
 
         <div className="pt-24 md:pt-32 lg:pt-40 pb-16 md:pb-24 lg:pb-32 container flex flex-col items-center gap-16 md:gap-24 lg:gap-32">
           <TextAnimation
-            children="Başvuru Formları"
+            text="Başvuru Formları"
             type="reveal-blur"
             className="text-center text-4xl md:text-5xl lg:text-6xl font-extrabold"
           />
