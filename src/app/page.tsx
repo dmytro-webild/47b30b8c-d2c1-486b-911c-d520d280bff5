@@ -18,53 +18,37 @@ import { Award, Flag, Lightbulb, MapPin, MessageSquare, TrendingUp, Users } from
 export default function LandingPage() {
   return (
     <ThemeProvider
-        defaultButtonVariant="expand-hover"
-        defaultTextAnimation="background-highlight"
+        defaultButtonVariant="shift-hover"
+        defaultTextAnimation="reveal-blur"
         borderRadius="soft"
-        contentWidth="medium"
+        contentWidth="compact"
         sizing="mediumLargeSizeMediumTitles"
-        background="noiseDiagonalGradient"
-        cardStyle="solid"
-        primaryButtonStyle="radial-glow"
-        secondaryButtonStyle="radial-glow"
-        headingFontWeight="medium"
+        background="noise"
+        cardStyle="glass-elevated"
+        primaryButtonStyle="double-inset"
+        secondaryButtonStyle="glass"
+        headingFontWeight="semibold"
     >
       <ReactLenis root>
   <div id="nav" data-section="nav">
       <NavbarStyleFullscreen
       navItems={[
         {
-          name: "Anasayfa",
-          id: "hero",
-        },
+          name: "Anasayfa",          id: "hero"},
         {
-          name: "Simülasyonlar",
-          id: "simulations",
-        },
+          name: "Simülasyonlar",          id: "simulations"},
         {
-          name: "Başvuru",
-          id: "application",
-        },
+          name: "Başvuru",          id: "application"},
         {
-          name: "Başarı Hikayeleri",
-          id: "testimonials",
-        },
+          name: "Başarı Hikayeleri",          id: "testimonials"},
         {
-          name: "Blog",
-          id: "blog",
-        },
+          name: "Blog",          id: "blog"},
         {
-          name: "SSS",
-          id: "faq",
-        },
+          name: "SSS",          id: "faq"},
         {
-          name: "Eğitmenler",
-          id: "team",
-        },
+          name: "Eğitmenler",          id: "team"},
         {
-          name: "Ortaklar",
-          id: "partners",
-        },
+          name: "Ortaklar",          id: "partners"},
       ]}
       brandName="Simülasyon Türkiye"
     />
@@ -73,72 +57,45 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroSplit
       background={{
-        variant: "glowing-orb",
-      }}
+        variant: "glowing-orb"}}
       imagePosition="right"
       title="Geleceğin Karar Vericileri Burada Yetişiyor"
       description="Hukuk, İnsan Hakları ve Siyaset Simülasyonlarıyla Gerçek Dünyayı Deneyimle."
       buttons={[
         {
-          text: "Hemen Başvur",
-          href: "#application",
-        },
+          text: "Hemen Başvur",          href: "#application"},
         {
-          text: "Simülasyonları Keşfet",
-          href: "#simulations",
-        },
+          text: "Simülasyonları Keşfet",          href: "#simulations"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/corporate-team-workers-it-company_1303-19454.jpg"
       imageAlt="Modern adliye binası, meclis salonu ve insan haklarını temsil eden görseller"
       mediaAnimation="slide-up"
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/young-blond-student-smiling-happy-standing-university_839833-13551.jpg",
-          alt: "Confident young male student",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-blond-student-smiling-happy-standing-university_839833-13551.jpg",          alt: "Confident young male student"},
         {
-          src: "http://img.b2bpic.net/free-photo/businesswoman-making-phone-call-outdoors_23-2148002104.jpg",
-          alt: "Smiling female student leader",
-        },
+          src: "http://img.b2bpic.net/free-photo/businesswoman-making-phone-call-outdoors_23-2148002104.jpg",          alt: "Smiling female student leader"},
         {
-          src: "http://img.b2bpic.net/free-photo/closeup-tensed-business-man-office-lounge_1262-3739.jpg",
-          alt: "Thoughtful male participant",
-        },
+          src: "http://img.b2bpic.net/free-photo/closeup-tensed-business-man-office-lounge_1262-3739.jpg",          alt: "Thoughtful male participant"},
         {
-          src: "http://img.b2bpic.net/free-photo/happy-young-woman-showing-her-fists-white-background_176474-114273.jpg",
-          alt: "Enthusiastic female student",
-        },
+          src: "http://img.b2bpic.net/free-photo/happy-young-woman-showing-her-fists-white-background_176474-114273.jpg",          alt: "Enthusiastic female student"},
         {
-          src: "http://img.b2bpic.net/free-photo/young-people-having-fun_23-2149833016.jpg",
-          alt: "Diverse group of young leaders",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-people-having-fun_23-2149833016.jpg",          alt: "Diverse group of young leaders"},
       ]}
       avatarText="25.000+ Genç Lider Katıldı"
       marqueeItems={[
         {
-          type: "text-icon",
-          text: "Liderlik Gelişimi",
-          icon: TrendingUp,
+          type: "text-icon",          text: "Liderlik Gelişimi",          icon: TrendingUp,
         },
         {
-          type: "image",
-          src: "http://img.b2bpic.net/free-photo/diverse-pupils-public-library-attending-video-conference-webinar-lesson_482257-118026.jpg",
-          alt: "Students collaborating learning",
+          type: "image",          src: "http://img.b2bpic.net/free-photo/diverse-pupils-public-library-attending-video-conference-webinar-lesson_482257-118026.jpg",          alt: "Students collaborating learning"},
+        {
+          type: "text-icon",          text: "Kritik Düşünme",          icon: Lightbulb,
         },
         {
-          type: "text-icon",
-          text: "Kritik Düşünme",
-          icon: Lightbulb,
-        },
+          type: "image",          src: "http://img.b2bpic.net/free-photo/group-diversity-friends-standing-staircase_53876-14005.jpg",          alt: "Youth summit leadership building"},
         {
-          type: "image",
-          src: "http://img.b2bpic.net/free-photo/group-diversity-friends-standing-staircase_53876-14005.jpg",
-          alt: "Youth summit leadership building",
-        },
-        {
-          type: "text-icon",
-          text: "Etkili İletişim",
-          icon: MessageSquare,
+          type: "text-icon",          text: "Etkili İletişim",          icon: MessageSquare,
         },
       ]}
     />
@@ -152,32 +109,16 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "m1",
-          value: "25.000+",
-          title: "Katılımcı Sayısı",
-          description: "Her yıl büyüyen genç lider topluluğu.",
-          icon: Users,
+          id: "m1",          value: "25.000+",          title: "Katılımcı Sayısı",          description: "Her yıl büyüyen genç lider topluluğu.",          icon: Users,
         },
         {
-          id: "m2",
-          value: "150+",
-          title: "Düzenlenen Simülasyon",
-          description: "Çeşitli alanlarda gerçekçi deneyimler sunuyoruz.",
-          icon: Flag,
+          id: "m2",          value: "150+",          title: "Düzenlenen Simülasyon",          description: "Çeşitli alanlarda gerçekçi deneyimler sunuyoruz.",          icon: Flag,
         },
         {
-          id: "m3",
-          value: "81",
-          title: "Şehir Sayısı",
-          description: "Türkiye'nin dört bir yanından gençlere ulaşıyoruz.",
-          icon: MapPin,
+          id: "m3",          value: "81",          title: "Şehir Sayısı",          description: "Türkiye'nin dört bir yanından gençlere ulaşıyoruz.",          icon: MapPin,
         },
         {
-          id: "m4",
-          value: "120+",
-          title: "Eğitmen Sayısı",
-          description: "Alanında uzman ve deneyimli eğitmen kadrosu.",
-          icon: Award,
+          id: "m4",          value: "120+",          title: "Eğitmen Sayısı",          description: "Alanında uzman ve deneyimli eğitmen kadrosu.",          icon: Award,
         },
       ]}
       title="Etki Alanımız ve Başarılarımız"
@@ -192,63 +133,32 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          id: "s1",
-          label: "Hukuk Simülasyonu",
-          title: "Adaletin Kalbinde Yer Alın",
-          items: [
-            "Gerçekçi mahkeme salonu deneyimi",
-            "Savcı, avukat ve hakim rolleriyle duruşma",
-            "Dava analizi ve hukuki süreçleri anlama",
-          ],
+          id: "s1",          label: "Hukuk Simülasyonu",          title: "Adaletin Kalbinde Yer Alın",          items: [
+            "Gerçekçi mahkeme salonu deneyimi",            "Savcı, avukat ve hakim rolleriyle duruşma",            "Dava analizi ve hukuki süreçleri anlama"],
           buttons: [
             {
-              text: "Detayları Gör",
-              href: "#application",
-            },
+              text: "Detayları Gör",              href: "#application"},
           ],
         },
         {
-          id: "s2",
-          label: "İnsan Hakları Simülasyonu",
-          title: "Küresel Sorunlara Çözüm Üretin",
-          items: [
-            "Birleşmiş Milletler tarzı komisyon çalışmaları",
-            "Küresel insan hakları sorunlarına odaklanma",
-            "Raporlama ve uluslararası diyalog deneyimi",
-          ],
+          id: "s2",          label: "İnsan Hakları Simülasyonu",          title: "Küresel Sorunlara Çözüm Üretin",          items: [
+            "Birleşmiş Milletler tarzı komisyon çalışmaları",            "Küresel insan hakları sorunlarına odaklanma",            "Raporlama ve uluslararası diyalog deneyimi"],
           buttons: [
             {
-              text: "Detayları Gör",
-              href: "#application",
-            },
+              text: "Detayları Gör",              href: "#application"},
           ],
         },
         {
-          id: "s3",
-          label: "Siyaset Simülasyonu",
-          title: "Meclis Arenasında Liderlik Edin",
-          items: [
-            "Meclis ve komisyon yapılarında aktif rol",
-            "Kanun teklifleri hazırlama ve müzakere etme",
-            "Liderlik ve ikna becerilerini geliştirme",
-          ],
+          id: "s3",          label: "Siyaset Simülasyonu",          title: "Meclis Arenasında Liderlik Edin",          items: [
+            "Meclis ve komisyon yapılarında aktif rol",            "Kanun teklifleri hazırlama ve müzakere etme",            "Liderlik ve ikna becerilerini geliştirme"],
           buttons: [
             {
-              text: "Detayları Gör",
-              href: "#application",
-            },
+              text: "Detayları Gör",              href: "#application"},
           ],
         },
         {
-          id: "s4",
-          label: "Gelişim Alanları",
-          title: "Kendinizi Kapsamlı Geliştirin",
-          items: [
-            "Liderlik Gelişimi: Geleceğin yöneticisi olun.",
-            "Kritik Düşünme: Karmaşık problemleri çözün.",
-            "Topluluk Önünde Konuşma: Etkili iletişim kurun.",
-            "Ağ Kurma Fırsatları: Geleceğin liderleriyle tanışın.",
-          ],
+          id: "s4",          label: "Gelişim Alanları",          title: "Kendinizi Kapsamlı Geliştirin",          items: [
+            "Liderlik Gelişimi: Geleceğin yöneticisi olun.",            "Kritik Düşünme: Karmaşık problemleri çözün.",            "Topluluk Önünde Konuşma: Etkili iletişim kurun.",            "Ağ Kurma Fırsatları: Geleceğin liderleriyle tanışın."],
         },
       ]}
       title="Ana Simülasyon Alanlarımız"
@@ -264,45 +174,15 @@ export default function LandingPage() {
       carouselMode="buttons"
       testimonials={[
         {
-          id: "1",
-          name: "Ayşe Yılmaz",
-          role: "Hukuk Fakültesi Öğrencisi",
-          testimonial: "Hukuk Simülasyonu sayesinde teorik bilgilerimi pratiğe dökme fırsatı buldum. Kariyerime yön veren eşsiz bir deneyimdi.",
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-man-shirt-jeans-holds-his-arm-his-chin-isolated-white_231208-6143.jpg",
-          imageAlt: "Ayşe Yılmaz portresi",
-        },
+          id: "1",          name: "Ayşe Yılmaz",          role: "Hukuk Fakültesi Öğrencisi",          testimonial: "Hukuk Simülasyonu sayesinde teorik bilgilerimi pratiğe dökme fırsatı buldum. Kariyerime yön veren eşsiz bir deneyimdi.",          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-man-shirt-jeans-holds-his-arm-his-chin-isolated-white_231208-6143.jpg",          imageAlt: "Ayşe Yılmaz portresi"},
         {
-          id: "2",
-          name: "Can Demir",
-          role: "Siyaset Bilimi Öğrencisi",
-          testimonial: "Siyaset Simülasyonu, müzakere becerilerimi inanılmaz geliştirdi. Gelecekteki siyasi kariyerim için mükemmel bir başlangıç oldu.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-student-graduation-cap_93675-133878.jpg",
-          imageAlt: "Can Demir portresi",
-        },
+          id: "2",          name: "Can Demir",          role: "Siyaset Bilimi Öğrencisi",          testimonial: "Siyaset Simülasyonu, müzakere becerilerimi inanılmaz geliştirdi. Gelecekteki siyasi kariyerim için mükemmel bir başlangıç oldu.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-student-graduation-cap_93675-133878.jpg",          imageAlt: "Can Demir portresi"},
         {
-          id: "3",
-          name: "Elif Kaya",
-          role: "Uluslararası İlişkiler Mezunu",
-          testimonial: "İnsan Hakları Simülasyonu, küresel sorunlara farklı açılardan bakmamı sağladı. Gerçek bir Birleşmiş Milletler deneyimiydi.",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-content-mature-business-man-office_1262-2979.jpg",
-          imageAlt: "Elif Kaya portresi",
-        },
+          id: "3",          name: "Elif Kaya",          role: "Uluslararası İlişkiler Mezunu",          testimonial: "İnsan Hakları Simülasyonu, küresel sorunlara farklı açılardan bakmamı sağladı. Gerçek bir Birleşmiş Milletler deneyimiydi.",          imageSrc: "http://img.b2bpic.net/free-photo/closeup-content-mature-business-man-office_1262-2979.jpg",          imageAlt: "Elif Kaya portresi"},
         {
-          id: "4",
-          name: "Mert Öztürk",
-          role: "Lise Öğrencisi",
-          testimonial: "Bu simülasyonlar, lisedeyken bile büyük sorumluluklar alabileceğimi gösterdi. Gelecekteki liderlik yolculuğum için harika bir adımdı.",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-3354.jpg",
-          imageAlt: "Mert Öztürk portresi",
-        },
+          id: "4",          name: "Mert Öztürk",          role: "Lise Öğrencisi",          testimonial: "Bu simülasyonlar, lisedeyken bile büyük sorumluluklar alabileceğimi gösterdi. Gelecekteki liderlik yolculuğum için harika bir adımdı.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-3354.jpg",          imageAlt: "Mert Öztürk portresi"},
         {
-          id: "5",
-          name: "Zeynep Arslan",
-          role: "Sosyal Bilimler Öğrencisi",
-          testimonial: "Katılımcılarla kurduğum bağlar ve edindiğim perspektifler paha biçilmez. Kendimi çok daha donanımlı hissediyorum.",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-friends-hug_23-2148576856.jpg",
-          imageAlt: "Zeynep Arslan portresi",
-        },
+          id: "5",          name: "Zeynep Arslan",          role: "Sosyal Bilimler Öğrencisi",          testimonial: "Katılımcılarla kurduğum bağlar ve edindiğim perspektifler paha biçilmez. Kendimi çok daha donanımlı hissediyorum.",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-friends-hug_23-2148576856.jpg",          imageAlt: "Zeynep Arslan portresi"},
       ]}
       title="Başarı Hikayeleri"
       description="Katılımcılarımızın deneyimlerinden ilham alın ve simülasyonlarımızın hayatlarını nasıl değiştirdiğini keşfedin."
@@ -319,38 +199,11 @@ export default function LandingPage() {
       description="Liderlik, hukuk, insan hakları ve siyaset üzerine en güncel makaleler ve analizler."
       blogs={[
         {
-          id: "b1",
-          category: "Hukuk",
-          title: "Yargı Reformları ve Gençlerin Rolü",
-          excerpt: "Türkiye'deki yargı reformlarının güncel durumu ve gençlerin bu süreçteki aktif katılımının önemi.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-judges-gavel_1252-733.jpg",
-          imageAlt: "Hukuk makalesi görseli",
-          authorName: "Prof. Dr. Ali Can",
-          authorAvatar: "http://img.b2bpic.net/free-photo/close-up-businessman-with-bruises_1098-1086.jpg",
-          date: "15 Mayıs 2024",
-        },
+          id: "b1",          category: "Hukuk",          title: "Yargı Reformları ve Gençlerin Rolü",          excerpt: "Türkiye'deki yargı reformlarının güncel durumu ve gençlerin bu süreçteki aktif katılımının önemi.",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-judges-gavel_1252-733.jpg",          imageAlt: "Hukuk makalesi görseli",          authorName: "Prof. Dr. Ali Can",          authorAvatar: "http://img.b2bpic.net/free-photo/close-up-businessman-with-bruises_1098-1086.jpg",          date: "15 Mayıs 2024"},
         {
-          id: "b2",
-          category: "İnsan Hakları",
-          title: "Dijital Çağda İnsan Hakları İhlalleri",
-          excerpt: "Teknolojinin gelişimiyle ortaya çıkan yeni insan hakları sorunları ve çözüm önerileri.",
-          imageSrc: "http://img.b2bpic.net/free-photo/person-holding-globe-white-background_23-2148494951.jpg",
-          imageAlt: "İnsan hakları makalesi görseli",
-          authorName: "Dr. Deniz Akın",
-          authorAvatar: "http://img.b2bpic.net/free-photo/young-woman-smiling-while-posing_176474-95622.jpg",
-          date: "10 Nisan 2024",
-        },
+          id: "b2",          category: "İnsan Hakları",          title: "Dijital Çağda İnsan Hakları İhlalleri",          excerpt: "Teknolojinin gelişimiyle ortaya çıkan yeni insan hakları sorunları ve çözüm önerileri.",          imageSrc: "http://img.b2bpic.net/free-photo/person-holding-globe-white-background_23-2148494951.jpg",          imageAlt: "İnsan hakları makalesi görseli",          authorName: "Dr. Deniz Akın",          authorAvatar: "http://img.b2bpic.net/free-photo/young-woman-smiling-while-posing_176474-95622.jpg",          date: "10 Nisan 2024"},
         {
-          id: "b3",
-          category: "Siyaset",
-          title: "Gençlerin Siyasete Katılımı ve Gelecek",
-          excerpt: "Gençlerin siyasi süreçlerde daha aktif rol almasının önemi ve bunun toplumsal etkisi.",
-          imageSrc: "http://img.b2bpic.net/free-photo/corporate-workers-brainstorming-together_23-2148804566.jpg",
-          imageAlt: "Siyaset makalesi görseli",
-          authorName: "Doç. Dr. Emre Yıldız",
-          authorAvatar: "http://img.b2bpic.net/free-photo/young-man-new-york-city-daytime_23-2149488497.jpg",
-          date: "28 Mart 2024",
-        },
+          id: "b3",          category: "Siyaset",          title: "Gençlerin Siyasete Katılımı ve Gelecek",          excerpt: "Gençlerin siyasi süreçlerde daha aktif rol almasının önemi ve bunun toplumsal etkisi.",          imageSrc: "http://img.b2bpic.net/free-photo/corporate-workers-brainstorming-together_23-2148804566.jpg",          imageAlt: "Siyaset makalesi görseli",          authorName: "Doç. Dr. Emre Yıldız",          authorAvatar: "http://img.b2bpic.net/free-photo/young-man-new-york-city-daytime_23-2149488497.jpg",          date: "28 Mart 2024"},
       ]}
     />
   </div>
@@ -361,30 +214,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "f1",
-          title: "Simülasyonlara kimler katılabilir?",
-          content: "Lise ve üniversite öğrencisi tüm gençler simülasyonlarımıza başvurabilir. Yaş ve sınıf kısıtlamaları simülasyon türüne göre değişebilir.",
-        },
+          id: "f1",          title: "Simülasyonlara kimler katılabilir?",          content: "Lise ve üniversite öğrencisi tüm gençler simülasyonlarımıza başvurabilir. Yaş ve sınıf kısıtlamaları simülasyon türüne göre değişebilir."},
         {
-          id: "f2",
-          title: "Başvuru süreci nasıl işliyor?",
-          content: "Web sitemizdeki başvuru formunu doldurarak ilgi alanınıza göre simülasyonlara ön başvuru yapabilirsiniz. Detaylı bilgilendirme e-posta ile yapılacaktır.",
-        },
+          id: "f2",          title: "Başvuru süreci nasıl işliyor?",          content: "Web sitemizdeki başvuru formunu doldurarak ilgi alanınıza göre simülasyonlara ön başvuru yapabilirsiniz. Detaylı bilgilendirme e-posta ile yapılacaktır."},
         {
-          id: "f3",
-          title: "Simülasyonlar online mı, yüz yüze mi yapılıyor?",
-          content: "Simülasyonlarımız hem online hem de Türkiye'nin farklı şehirlerinde yüz yüze olarak düzenlenmektedir. Etkinlik takvimimizden detaylara ulaşabilirsiniz.",
-        },
+          id: "f3",          title: "Simülasyonlar online mı, yüz yüze mi yapılıyor?",          content: "Simülasyonlarımız hem online hem de Türkiye'nin farklı şehirlerinde yüz yüze olarak düzenlenmektedir. Etkinlik takvimimizden detaylara ulaşabilirsiniz."},
         {
-          id: "f4",
-          title: "Sertifika veriliyor mu?",
-          content: "Evet, simülasyonlarımızı başarıyla tamamlayan tüm katılımcılara katılım sertifikası verilmektedir.",
-        },
+          id: "f4",          title: "Sertifika veriliyor mu?",          content: "Evet, simülasyonlarımızı başarıyla tamamlayan tüm katılımcılara katılım sertifikası verilmektedir."},
         {
-          id: "f5",
-          title: "Eğitmenleriniz kimlerdir?",
-          content: "Eğitmen kadromuz, alanında uzman akademisyenler, hukukçular, diplomatlar ve siyaset bilimcilerden oluşmaktadır. Kendileri hakkında detaylı bilgiyi Eğitmenler bölümünde bulabilirsiniz.",
-        },
+          id: "f5",          title: "Eğitmenleriniz kimlerdir?",          content: "Eğitmen kadromuz, alanında uzman akademisyenler, hukukçular, diplomatlar ve siyaset bilimcilerden oluşmaktadır. Kendileri hakkında detaylı bilgiyi Eğitmenler bölümünde bulabilirsiniz."},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/side-view-surprised-friends-reading-messages_23-2150104900.jpg"
       imageAlt="Soru soran gençlerin bir arada olduğu bir görsel"
@@ -404,35 +242,15 @@ export default function LandingPage() {
       membersAnimation="slide-up"
       members={[
         {
-          id: "t1",
-          name: "Prof. Dr. Ayşe Tunç",
-          imageSrc: "http://img.b2bpic.net/free-photo/glad-young-man-with-african-hairstyle-posing-with-arms-crossed-his-office-with-other-employees-male-manager-blue-shirt-smiling-conference-workplace_197531-3748.jpg",
-          imageAlt: "Prof. Dr. Ayşe Tunç portresi",
-        },
+          id: "t1",          name: "Prof. Dr. Ayşe Tunç",          imageSrc: "http://img.b2bpic.net/free-photo/glad-young-man-with-african-hairstyle-posing-with-arms-crossed-his-office-with-other-employees-male-manager-blue-shirt-smiling-conference-workplace_197531-3748.jpg",          imageAlt: "Prof. Dr. Ayşe Tunç portresi"},
         {
-          id: "t2",
-          name: "Av. Mehmet Kara",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-it-professional-silicon-valley-company-office-developing-software-apps-happy_482257-136225.jpg",
-          imageAlt: "Av. Mehmet Kara portresi",
-        },
+          id: "t2",          name: "Av. Mehmet Kara",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-it-professional-silicon-valley-company-office-developing-software-apps-happy_482257-136225.jpg",          imageAlt: "Av. Mehmet Kara portresi"},
         {
-          id: "t3",
-          name: "Doç. Dr. Zeynep Erdem",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-people-working-office-with-digital-tablet_1301-6633.jpg",
-          imageAlt: "Doç. Dr. Zeynep Erdem portresi",
-        },
+          id: "t3",          name: "Doç. Dr. Zeynep Erdem",          imageSrc: "http://img.b2bpic.net/free-photo/business-people-working-office-with-digital-tablet_1301-6633.jpg",          imageAlt: "Doç. Dr. Zeynep Erdem portresi"},
         {
-          id: "t4",
-          name: "Dr. Onur Tekin",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-office_23-2147785102.jpg",
-          imageAlt: "Dr. Onur Tekin portresi",
-        },
+          id: "t4",          name: "Dr. Onur Tekin",          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-office_23-2147785102.jpg",          imageAlt: "Dr. Onur Tekin portresi"},
         {
-          id: "t5",
-          name: "Aslı Güneş",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-engineer-using-computer-charts-design-desk-businesswoman-looking-camera-working-with-monitor-project-planning-person-with-corporate-job-company-office_482257-28209.jpg",
-          imageAlt: "Aslı Güneş portresi",
-        },
+          id: "t5",          name: "Aslı Güneş",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-engineer-using-computer-charts-design-desk-businesswoman-looking-camera-working-with-monitor-project-planning-person-with-corporate-job-company-office_482257-28209.jpg",          imageAlt: "Aslı Güneş portresi"},
       ]}
       memberVariant="card"
     />
@@ -443,14 +261,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "Üniversite A",
-        "Kurum B",
-        "Vakıf C",
-        "Sponsor D",
-        "Dernek E",
-        "Bakanlık F",
-        "Konsey G",
-      ]}
+        "Üniversite A",        "Kurum B",        "Vakıf C",        "Sponsor D",        "Dernek E",        "Bakanlık F",        "Konsey G"]}
       title="Destekçilerimiz ve Ortaklarımız"
       description="Geleceğin liderlerini birlikte yetiştiriyoruz. Değerli kurumlarla iş birliği içindeyiz."
       speed={35}
@@ -461,22 +272,15 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={false}
       background={{
-        variant: "radial-gradient",
-      }}
+        variant: "radial-gradient"}}
       text="Türkiye'nin en prestijli genç liderlik simülasyonlarına hemen başvur! Geleceğin karar vericisi sen ol."
       buttons={[
         {
-          text: "Hukuk Simülasyonu İçin Başvur",
-          href: "#",
-        },
+          text: "Hukuk Simülasyonu İçin Başvur",          href: "#"},
         {
-          text: "İnsan Hakları Simülasyonu İçin Başvur",
-          href: "#",
-        },
+          text: "İnsan Hakları Simülasyonu İçin Başvur",          href: "#"},
         {
-          text: "Siyaset Simülasyonu İçin Başvur",
-          href: "#",
-        },
+          text: "Siyaset Simülasyonu İçin Başvur",          href: "#"},
       ]}
     />
   </div>
@@ -488,84 +292,51 @@ export default function LandingPage() {
       logoText="Simülasyon Türkiye"
       columns={[
         {
-          title: "Hakkımızda",
-          items: [
+          title: "Hakkımızda",          items: [
             {
-              label: "Platform",
-              href: "#hero",
-            },
+              label: "Platform",              href: "#hero"},
             {
-              label: "Misyonumuz",
-              href: "#",
-            },
+              label: "Misyonumuz",              href: "#"},
             {
-              label: "Değerlerimiz",
-              href: "#",
-            },
+              label: "Değerlerimiz",              href: "#"},
           ],
         },
         {
-          title: "Simülasyonlar",
-          items: [
+          title: "Simülasyonlar",          items: [
             {
-              label: "Hukuk",
-              href: "#simulations",
-            },
+              label: "Hukuk",              href: "#simulations"},
             {
-              label: "İnsan Hakları",
-              href: "#simulations",
-            },
+              label: "İnsan Hakları",              href: "#simulations"},
             {
-              label: "Siyaset",
-              href: "#simulations",
-            },
+              label: "Siyaset",              href: "#simulations"},
           ],
         },
         {
-          title: "Kaynaklar",
-          items: [
+          title: "Kaynaklar",          items: [
             {
-              label: "Blog",
-              href: "#blog",
-            },
+              label: "Blog",              href: "#blog"},
             {
-              label: "SSS",
-              href: "#faq",
-            },
+              label: "SSS",              href: "#faq"},
             {
-              label: "Eğitmenler",
-              href: "#team",
-            },
+              label: "Eğitmenler",              href: "#team"},
           ],
         },
         {
-          title: "Yasal",
-          items: [
+          title: "Yasal",          items: [
             {
-              label: "KVKK",
-              href: "#",
-            },
+              label: "KVKK",              href: "#"},
             {
-              label: "Gizlilik Politikası",
-              href: "#",
-            },
+              label: "Gizlilik Politikası",              href: "#"},
             {
-              label: "Kullanım Koşulları",
-              href: "#",
-            },
+              label: "Kullanım Koşulları",              href: "#"},
           ],
         },
         {
-          title: "İletişim",
-          items: [
+          title: "İletişim",          items: [
             {
-              label: "Bize Ulaşın",
-              href: "#application",
-            },
+              label: "Bize Ulaşın",              href: "#application"},
             {
-              label: "Sosyal Medya",
-              href: "#",
-            },
+              label: "Sosyal Medya",              href: "#"},
           ],
         },
       ]}
