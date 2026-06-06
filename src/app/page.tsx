@@ -48,7 +48,7 @@ export default function LandingPage() {
         {
           name: "Ortaklar",          id: "partners"},
         {
-          name: "İletişim",          href: "/contact"},
+          name: "İletişim",          id: "/contact"},
       ]}
       brandName="Simülasyon Türkiye"
     />
