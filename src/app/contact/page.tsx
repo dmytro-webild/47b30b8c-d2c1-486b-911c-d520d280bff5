@@ -40,7 +40,7 @@ export default function ContactPage() {
               {
                 name: "Ortaklar",                id: "partners"},
               {
-                name: "İletişim",                href: "/contact"},
+                name: "İletişim",                id: "/contact"},
             ]}
             brandName="Simülasyon Türkiye"
           />
