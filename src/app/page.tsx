@@ -224,7 +224,7 @@ export default function LandingPage() {
         {
           id: "f5",          title: "Eğitmenleriniz kimlerdir?",          content: "Eğitmen kadromuz, alanında uzman akademisyenler, hukukçular, diplomatlar ve siyaset bilimcilerden oluşmaktadır. Kendileri hakkında detaylı bilgiyi Eğitmenler bölümünde bulabilirsiniz."},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/side-view-surprised-friends-reading-messages_23-2150104900.jpg"
+      imageSrc="https://img.b2bpic.net/free-photo/panoramic-istanbul-city-twilight-turkey_335224-1278.jpg?id=16132550"
       imageAlt="Soru soran gençlerin bir arada olduğu bir görsel"
       mediaAnimation="slide-up"
       mediaPosition="left"
